@@ -1,0 +1,7 @@
+target,model,n_features,selected_features,selected_alpha,mae,test_rmse,r2,grouped_cv_rmse
+cooling_load,Random Forest,8,"relative_compactness, surface_area, wall_area, roof_area, overall_height, orientation, glazing_area, glazing_area_distribution",,1.083887662337662,1.7529591202329262,0.9668362042572987,1.698035015681459
+cooling_load,Linear Regression,6,"relative_compactness, surface_area, wall_area, roof_area, overall_height, glazing_area",,2.2012098555025923,3.1550281914238427,0.8925696121928984,3.2770332075603634
+cooling_load,Ridge Regression,6,"relative_compactness, surface_area, wall_area, roof_area, overall_height, glazing_area",0.1,2.200636826558394,3.155352216358032,0.8925475446171137,3.2785946668744548
+heating_load,Random Forest,6,"relative_compactness, surface_area, wall_area, roof_area, overall_height, glazing_area",,0.37726385349781644,0.5035474959472203,0.9975673585363539,0.8544099013727318
+heating_load,Ridge Regression,8,"relative_compactness, surface_area, wall_area, roof_area, overall_height, orientation, glazing_area, glazing_area_distribution",0.1,2.182897947019814,3.0263704473584436,0.9121298438005049,3.0144640634871678
+heating_load,Linear Regression,8,"relative_compactness, surface_area, wall_area, roof_area, overall_height, orientation, glazing_area, glazing_area_distribution",,2.1820729961538934,3.0254268535103717,0.9121846294352439,3.0153894303775797
