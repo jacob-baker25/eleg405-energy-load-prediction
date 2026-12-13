@@ -94,7 +94,7 @@ With the virtual environment activated, run the notebooks in `notebooks/` in ord
 3. `03_random_forest_nate.ipynb` — random forest experiments
 4. `04_robustness_jacob.ipynb` — repeated and design-grouped CV for linear and ridge (about 12 minutes)
 5. `05_linear_diagnostics_jacob.ipynb` — linear failure analysis and ridge alpha sweep
-6. `06_results_summary.ipynb` — combined tables and figures from the saved 
+6. `06_results_summary.ipynb` — combined tables and figures from the saved results
 7. `07_random_forest_evaluation_nate.ipynb` — random forest robustness evaluation cross-model comparisons, computational performance, final held-out testing, and prediction error analysis
 
 Notebook 06 only reads `results/tables/`, so re-run it after any model notebook updates its results. To include a new results file, add it to `RESULT_FILES` in that notebook.
@@ -284,9 +284,3 @@ All 14 result tables and 7 visualizations were successfully generated and verifi
 ### Overall Findings
 
 Random Forest achieved the strongest prediction accuracy across both heating and cooling targets while maintaining practical computational costs for this dataset. The results demonstrate that model complexity and feature availability influence building energy-load prediction, with nonlinear modeling providing substantial accuracy improvements over Linear and Ridge Regression.
-
-### Remaining Work
-
-- Verify reproducibility from a clean environment.
-- Complete the final recorded presentation.
-- Complete the final IEEE project report.
